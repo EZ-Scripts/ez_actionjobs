@@ -1,8 +1,8 @@
 /* RedM look, as in the ez scripts (ez_eventworld / ez_buildings panels). Fonts and images come from jo_libs (JUMP ON studios) */
-@font-face { font-family: Crock; src: url(assets/fonts/crock.ttf) format("truetype"); font-display: block; }
-@font-face { font-family: Hapna; src: url(assets/fonts/Hapna.ttf) format("truetype"); font-weight: 400; font-display: block; }
-@font-face { font-family: Hapna; src: url(assets/fonts/HapnaMedium.ttf) format("truetype"); font-weight: 500; font-display: block; }
-@font-face { font-family: Hapna; src: url(assets/fonts/HapnaBold.ttf) format("truetype"); font-weight: 700; font-display: block; }
+@font-face { font-family: Crock; src: url(nui://ez_ui/fonts/crock.ttf) format("truetype"); font-display: block; }
+@font-face { font-family: Hapna; src: url(nui://ez_ui/fonts/Hapna.ttf) format("truetype"); font-weight: 400; font-display: block; }
+@font-face { font-family: Hapna; src: url(nui://ez_ui/fonts/HapnaMedium.ttf) format("truetype"); font-weight: 500; font-display: block; }
+@font-face { font-family: Hapna; src: url(nui://ez_ui/fonts/HapnaBold.ttf) format("truetype"); font-weight: 700; font-display: block; }
 
 :root {
     --text: #ffffff;
@@ -64,7 +64,7 @@ html, body {
 .window__bg {
     position: absolute;
     inset: 0;
-    background: url(assets/images/background.png) no-repeat;
+    background: url(nui://ez_ui/images/background.png) no-repeat;
     background-size: 100% 100%;
     filter: invert(100%);
     opacity: 0.96;
@@ -72,7 +72,7 @@ html, body {
 .window__smudge {
     position: absolute;
     inset: 0;
-    background: url(assets/images/background_smudge.png);
+    background: url(nui://ez_ui/images/background_smudge.png);
     background-size: 100% 100%;
     opacity: 0.3;
     -webkit-mask-image: linear-gradient(180deg, black 20%, transparent 80%);
@@ -98,7 +98,7 @@ html, body {
     padding: 0 6vh;
     display: grid;
     place-items: center;
-    background: url(assets/images/menu_header.png) no-repeat;
+    background: url(nui://ez_ui/images/menu_header.png) no-repeat;
     background-size: 100% 100%;
 }
 h1 {
@@ -115,7 +115,7 @@ h1 {
 .divider {
     height: 0.37vh;
     flex-shrink: 0;
-    background: url(assets/images/divider_line.png);
+    background: url(nui://ez_ui/images/divider_line.png);
     background-size: 100% 100%;
     opacity: 0.8;
 }
@@ -330,7 +330,7 @@ h1 {
     z-index: 6;
     transform: translate(-50%, -50%);
     padding: 1.2vh 7vh 1vh;
-    background: url(assets/images/menu_header.png) no-repeat;
+    background: url(nui://ez_ui/images/menu_header.png) no-repeat;
     background-size: 100% 100%;
     font-family: Crock, serif;
     font-size: 4.2vh;

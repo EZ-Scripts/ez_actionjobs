@@ -195,7 +195,7 @@ const Sound = {
     },
 
     file(name, volume = 0.5) {
-        const audio = new Audio(`assets/sounds/${name}.mp3`);
+        const audio = new Audio(`${EZ.BASE}sounds/${name}.mp3`);
         audio.volume = Math.min(1, volume * this.volume);
         audio.play().catch(() => {});
     },

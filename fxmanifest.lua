@@ -53,6 +53,7 @@ server_scripts {
 }
 
 dependencies {
+    'ez_ui',
     'jo_libs',
     'oxmysql',
     'vorp_core',

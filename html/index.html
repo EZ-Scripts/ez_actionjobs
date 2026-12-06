@@ -3,6 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <title>ez_actionjobs</title>
+    <script>
+        // Shared fonts, images and sounds come from ez_ui (this page keeps its own look, so ez.css isn't loaded)
+        // (decided by the address: a page jo_libs loads into its own NUI only gets GetParentResourceName after it has loaded)
+        window.EZ_UI = (typeof GetParentResourceName === "function" || location.protocol === "nui:" || location.hostname.indexOf("cfx-nui-") === 0) ? "nui://ez_ui/" : "../../ez_ui/";
+        document.write('<script src="' + EZ_UI + 'ez.js"><\/script>');
+    </script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
